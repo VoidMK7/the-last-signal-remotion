@@ -1,0 +1,24 @@
+{
+  "name": "roblox-cinematic-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A code-driven 3D cinematic animation starter built with Remotion and React Three Fiber.",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Main out/roblox-cinematic-demo.mp4",
+    "still": "remotion still src/index.ts Main out/preview.png"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.1.2",
+    "@remotion/cli": "^4.0.300",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.300",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.175.0",
+    "typescript": "^5.7.3"
+  }
+}
