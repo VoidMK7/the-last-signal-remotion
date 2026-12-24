@@ -63,8 +63,8 @@ export const CinematicScene: React.FC<Props> = ({frame}) => {
       }}
     >
       <Canvas
-        shadows
-        dpr={[1, 1.5]}
+  shadows={false}
+  dpr={1}
         camera={{
           position: [7, 5.2, 9],
           fov: 42,
@@ -72,9 +72,10 @@ export const CinematicScene: React.FC<Props> = ({frame}) => {
           far: 100,
         }}
         gl={{
-          antialias: true,
-          alpha: false,
-        }}
+  antialias: false,
+  alpha: false,
+  powerPreference: 'low-power',
+}}
         style={{
           position: 'absolute',
           inset: 0,
