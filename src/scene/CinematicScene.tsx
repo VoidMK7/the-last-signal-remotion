@@ -76,13 +76,11 @@ export const CinematicScene: React.FC<Props> = ({frame}) => {
   alpha: false,
   powerPreference: 'low-power',
 }}
-        style={{
-          position: 'absolute',
-          inset: 0,
-          width: '100%',
-          height: '100%',
-          display: 'block',
-        }}
+      style={{
+  width: '100%',
+  height: '100%',
+  display: 'block',
+}}
         onCreated={({gl}) => {
           gl.setClearColor(new THREE.Color('#91b9d8'));
         }}
